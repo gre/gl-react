@@ -1,6 +1,6 @@
 import type { VisitorLike } from "./Visitor";
 
-const g = global as any;
+const g = globalThis as any;
 let _globalVisitors: Array<VisitorLike> = (g.__glReactGlobalVisitor =
   g.__glReactGlobalVisitor || []);
 

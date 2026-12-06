@@ -130,7 +130,7 @@ export function shaderInfoEquals(s1: ShaderInfo, s2: ShaderInfo): boolean {
   return s1.frag === s2.frag && s1.vert === s2.vert;
 }
 
-const g = global as any;
+const g = globalThis as any;
 
 /**
  * Define shaders statically.
