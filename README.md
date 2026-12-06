@@ -2,13 +2,13 @@
 
 # <img width="32" alt="icon" src="https://cloud.githubusercontent.com/assets/211411/9813786/eacfcc24-5888-11e5-8f9b-5a907a2cbb21.png"> gl-react (v6)
 
-`gl-react` is a [React](https://facebook.github.io/react/) library to write and compose WebGL shaders. _Implement complex effects by composing React components._
+`gl-react` is a [React](https://react.dev/) library to write and compose WebGL shaders. _Implement complex effects by composing React components._
 
 This universal library must be coupled with one of the concrete implementations:
 
 - [`gl-react-dom`](packages/gl-react-dom/) for React DOM (backed by WebGL).
-- [`gl-react-native`](packages/gl-react-native/) for React Native (iOS/Android OpenGL, backed by [Expo implementation](https://docs.expo.io/versions/latest/sdk/gl-view.html) over unimodules).
-- [`gl-react-expo`](packages/gl-react-expo/) for React Native (iOS/Android OpenGL, backed by [Expo implementation](https://docs.expo.io/versions/latest/sdk/gl-view.html)).
+- [`gl-react-native`](packages/gl-react-native/) for React Native (iOS/Android OpenGL, backed by [Expo implementation](https://docs.expo.dev/versions/latest/sdk/gl-view/) over unimodules).
+- [`gl-react-expo`](packages/gl-react-expo/) for React Native (iOS/Android OpenGL, backed by [Expo implementation](https://docs.expo.dev/versions/latest/sdk/gl-view/)).
 - [`gl-react-headless`](packages/gl-react-headless/) for Node.js (backed by [headless-gl](https://github.com/stackgl/headless-gl))
 
 ## Links
@@ -20,7 +20,7 @@ This universal library must be coupled with one of the concrete implementations:
 
 ## References
 
-- [GLSL spec](https://www.khronos.org/registry/gles/specs/2.0/GLSL_ES_Specification_1.0.17.pdf)
+- [GLSL spec](https://registry.khronos.org/OpenGL/specs/es/2.0/GLSL_ES_Specification_1.00.pdf)
 - ['the books of shaders'](https://thebookofshaders.com)
 - [shader-school workshop](https://www.npmjs.com/package/shader-school)
 

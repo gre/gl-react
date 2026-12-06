@@ -2,7 +2,7 @@
 
 If you are using Expo, it is recommended to use `gl-react-expo` instead.
 
-`gl-react-native` is the [React Native](https://facebook.github.io/react-native/) implementation of [gl-react](https://github.com/gre/gl-react). It is in fact backed by [unimodules](https://github.com/unimodules/react-native-unimodules) and [expo-gl](https://www.npmjs.com/package/expo-gl).
+`gl-react-native` is the [React Native](https://reactnative.dev/) implementation of [gl-react](https://github.com/gre/gl-react). It is in fact backed by [unimodules](https://github.com/unimodules/react-native-unimodules) and [expo-gl](https://www.npmjs.com/package/expo-gl).
 
 ## Install
 
